@@ -112,7 +112,7 @@ dependency_overrides:
   archive: ^4.6.0
   # desktop_drop's portal support uses APIs compatible with dbus 0.8; align it
   # with wakelock_plus, which requires dbus 0.8.
-  dbus: ^0.8.0
+  dbus: 0.8.0
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
