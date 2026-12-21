@@ -1,4 +1,5 @@
 import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
 
 /// Tests to ensure pre-rendering is properly integrated in the PDF viewer.
@@ -41,15 +42,20 @@ void main() {
       );
     });
 
-    test('_preRenderPages calls PdfPageCacheService.instance.preRenderPages', () {
-      expect(
-        pdfViewerSource.contains('PdfPageCacheService.instance.preRenderPages'),
-        isTrue,
-        reason:
-            '_preRenderPages must use PdfPageCacheService.instance.preRenderPages '
-            'to actually trigger background page rendering.',
-      );
-    });
+    test(
+      '_preRenderPages calls PdfPageCacheService.instance.preRenderPages',
+      () {
+        expect(
+          pdfViewerSource.contains(
+            'PdfPageCacheService.instance.preRenderPages',
+          ),
+          isTrue,
+          reason:
+              '_preRenderPages must use PdfPageCacheService.instance.preRenderPages '
+              'to actually trigger background page rendering.',
+        );
+      },
+    );
 
     test('_preRenderPages is called at least 4 times in the source', () {
       // Count occurrences of _preRenderPages() calls (not the definition)
@@ -88,8 +94,7 @@ void main() {
       expect(
         methodBody.contains('_preRenderPages()'),
         isTrue,
-        reason:
-            '_goToNextPage must call _preRenderPages() to pre-cache pages when navigating forward.',
+        reason: '_goToNextPage must call _preRenderPages() to pre-cache pages when navigating forward.',
       );
     });
 
@@ -110,8 +115,7 @@ void main() {
       expect(
         methodBody.contains('_preRenderPages()'),
         isTrue,
-        reason:
-            '_goToPreviousPage must call _preRenderPages() to pre-cache pages when navigating backward.',
+        reason: '_goToPreviousPage must call _preRenderPages() to pre-cache pages when navigating backward.',
       );
     });
 
@@ -132,8 +136,7 @@ void main() {
       expect(
         methodBody.contains('_preRenderPages()'),
         isTrue,
-        reason:
-            '_onPageChanged must call _preRenderPages() to pre-cache pages when page changes.',
+        reason: '_onPageChanged must call _preRenderPages() to pre-cache pages when page changes.',
       );
     });
 
@@ -154,8 +157,7 @@ void main() {
       expect(
         methodBody.contains('_preRenderPages()'),
         isTrue,
-        reason:
-            '_onViewModeChanged must call _preRenderPages() to pre-cache pages when view mode changes.',
+        reason: '_onViewModeChanged must call _preRenderPages() to pre-cache pages when view mode changes.',
       );
     });
 
@@ -208,8 +210,7 @@ void main() {
       expect(
         hasNullGuard,
         isTrue,
-        reason:
-            '_preRenderPages must guard against null _pdfDocument to prevent errors.',
+        reason: '_preRenderPages must guard against null _pdfDocument to prevent errors.',
       );
     });
 

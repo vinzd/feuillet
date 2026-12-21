@@ -1,9 +1,11 @@
 import 'dart:async';
 import 'dart:io';
+
 import 'package:flutter/foundation.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:watcher/watcher.dart';
 import 'package:path/path.dart' as p;
+
 import '../models/database.dart';
 import 'app_settings_service.dart';
 

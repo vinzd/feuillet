@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../l10n/l10n_extension.dart';
 import '../models/database.dart';
 import '../utils/file_tree.dart';
@@ -130,18 +131,16 @@ class _FileTreeViewState extends State<FileTreeView> {
               Expanded(
                 child: Text(
                   node.name,
-                  style: Theme.of(
-                    context,
-                  ).textTheme.bodyLarge?.copyWith(fontWeight: FontWeight.w600),
+                  style: Theme.of(context).textTheme.bodyLarge
+                      ?.copyWith(fontWeight: FontWeight.w600),
                 ),
               ),
               Text(
                 isCompact
                     ? '$childCount'
                     : '$childCount ${context.l10n.treeItems}',
-                style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                  color: colorScheme.onSurfaceVariant,
-                ),
+                style: Theme.of(context).textTheme.bodySmall
+                    ?.copyWith(color: colorScheme.onSurfaceVariant),
               ),
             ],
           ),

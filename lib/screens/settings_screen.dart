@@ -1,8 +1,10 @@
 import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+
 import '../l10n/l10n_extension.dart';
 import '../router/app_router.dart';
 import '../services/app_settings_service.dart';
@@ -170,9 +172,9 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                     child: Chip(
                       label: Text(context.l10n.customDirectory),
                       avatar: const Icon(Icons.check, size: 18),
-                      backgroundColor: Theme.of(
-                        context,
-                      ).colorScheme.primaryContainer,
+                      backgroundColor: Theme.of(context)
+                          .colorScheme
+                          .primaryContainer,
                     ),
                   ),
                 if (kIsWeb)

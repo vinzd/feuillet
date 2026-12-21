@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../models/view_mode.dart';
 import '../utils/viewer_constants.dart';
 import 'zoom_slider.dart';

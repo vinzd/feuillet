@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../l10n/l10n_extension.dart';
 import '../models/database.dart';
 import '../services/annotation_service.dart';
@@ -125,9 +126,8 @@ class _FloatingAnnotationsPanelState extends State<FloatingAnnotationsPanel> {
   Future<void> _mergeLayer(AnnotationLayer layer) async {
     final otherLayers = _layers.where((l) => l.id != layer.id).toList();
     if (otherLayers.isEmpty) {
-      ScaffoldMessenger.of(
-        context,
-      ).showSnackBar(SnackBar(content: Text(context.l10n.noOtherLayers)));
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(context.l10n.noOtherLayers)));
       return;
     }
 
@@ -419,9 +419,8 @@ class _FloatingAnnotationsPanelState extends State<FloatingAnnotationsPanel> {
                       vertical: 6,
                     ),
                     color: isSelected
-                        ? Theme.of(
-                            context,
-                          ).colorScheme.primary.withValues(alpha: 0.15)
+                        ? Theme.of(context).colorScheme.primary
+                              .withValues(alpha: 0.15)
                         : null,
                     child: Row(
                       children: [
