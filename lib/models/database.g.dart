@@ -3922,32 +3922,30 @@ abstract class _$AppDatabase extends GeneratedDatabase {
       const DriftDatabaseOptions(storeDateTimeAsText: true);
 }
 
-typedef $$DocumentsTableCreateCompanionBuilder =
-    DocumentsCompanion Function({
-      Value<int> id,
-      required String name,
-      required String filePath,
-      Value<Uint8List?> pdfBytes,
-      Value<DateTime> dateAdded,
-      Value<DateTime?> lastOpened,
-      required DateTime lastModified,
-      required int fileSize,
-      Value<int> pageCount,
-      Value<String> documentType,
-    });
-typedef $$DocumentsTableUpdateCompanionBuilder =
-    DocumentsCompanion Function({
-      Value<int> id,
-      Value<String> name,
-      Value<String> filePath,
-      Value<Uint8List?> pdfBytes,
-      Value<DateTime> dateAdded,
-      Value<DateTime?> lastOpened,
-      Value<DateTime> lastModified,
-      Value<int> fileSize,
-      Value<int> pageCount,
-      Value<String> documentType,
-    });
+typedef $$DocumentsTableCreateCompanionBuilder = DocumentsCompanion Function({
+  Value<int> id,
+  required String name,
+  required String filePath,
+  Value<Uint8List?> pdfBytes,
+  Value<DateTime> dateAdded,
+  Value<DateTime?> lastOpened,
+  required DateTime lastModified,
+  required int fileSize,
+  Value<int> pageCount,
+  Value<String> documentType,
+});
+typedef $$DocumentsTableUpdateCompanionBuilder = DocumentsCompanion Function({
+  Value<int> id,
+  Value<String> name,
+  Value<String> filePath,
+  Value<Uint8List?> pdfBytes,
+  Value<DateTime> dateAdded,
+  Value<DateTime?> lastOpened,
+  Value<DateTime> lastModified,
+  Value<int> fileSize,
+  Value<int> pageCount,
+  Value<String> documentType,
+});
 
 final class $$DocumentsTableReferences
     extends BaseReferences<_$AppDatabase, $DocumentsTable, Document> {
@@ -4951,19 +4949,15 @@ class $$DocumentSettingsTableTableManager
                     >
                   >(state) {
                     if (documentId) {
-                      state =
-                          state.withJoin(
-                                currentTable: table,
-                                currentColumn: table.documentId,
-                                referencedTable:
-                                    $$DocumentSettingsTableReferences
-                                        ._documentIdTable(db),
-                                referencedColumn:
-                                    $$DocumentSettingsTableReferences
-                                        ._documentIdTable(db)
-                                        .id,
-                              )
-                              as T;
+                      state = state.withJoin(
+                        currentTable: table,
+                        currentColumn: table.documentId,
+                        referencedTable: $$DocumentSettingsTableReferences
+                            ._documentIdTable(db),
+                        referencedColumn: $$DocumentSettingsTableReferences
+                            ._documentIdTable(db)
+                            .id,
+                      ) as T;
                     }
 
                     return state;
@@ -5363,19 +5357,15 @@ class $$AnnotationLayersTableTableManager
                         >
                       >(state) {
                         if (documentId) {
-                          state =
-                              state.withJoin(
-                                    currentTable: table,
-                                    currentColumn: table.documentId,
-                                    referencedTable:
-                                        $$AnnotationLayersTableReferences
-                                            ._documentIdTable(db),
-                                    referencedColumn:
-                                        $$AnnotationLayersTableReferences
-                                            ._documentIdTable(db)
-                                            .id,
-                                  )
-                                  as T;
+                          state = state.withJoin(
+                            currentTable: table,
+                            currentColumn: table.documentId,
+                            referencedTable: $$AnnotationLayersTableReferences
+                                ._documentIdTable(db),
+                            referencedColumn: $$AnnotationLayersTableReferences
+                                ._documentIdTable(db)
+                                .id,
+                          ) as T;
                         }
 
                         return state;
@@ -5740,17 +5730,15 @@ class $$AnnotationsTableTableManager
                     >
                   >(state) {
                     if (layerId) {
-                      state =
-                          state.withJoin(
-                                currentTable: table,
-                                currentColumn: table.layerId,
-                                referencedTable: $$AnnotationsTableReferences
-                                    ._layerIdTable(db),
-                                referencedColumn: $$AnnotationsTableReferences
-                                    ._layerIdTable(db)
-                                    .id,
-                              )
-                              as T;
+                      state = state.withJoin(
+                        currentTable: table,
+                        currentColumn: table.layerId,
+                        referencedTable: $$AnnotationsTableReferences
+                            ._layerIdTable(db),
+                        referencedColumn: $$AnnotationsTableReferences
+                            ._layerIdTable(db)
+                            .id,
+                      ) as T;
                     }
 
                     return state;
@@ -5778,22 +5766,20 @@ typedef $$AnnotationsTableProcessedTableManager =
       Annotation,
       PrefetchHooks Function({bool layerId})
     >;
-typedef $$SetListsTableCreateCompanionBuilder =
-    SetListsCompanion Function({
-      Value<int> id,
-      required String name,
-      Value<String?> description,
-      Value<DateTime> createdAt,
-      Value<DateTime> modifiedAt,
-    });
-typedef $$SetListsTableUpdateCompanionBuilder =
-    SetListsCompanion Function({
-      Value<int> id,
-      Value<String> name,
-      Value<String?> description,
-      Value<DateTime> createdAt,
-      Value<DateTime> modifiedAt,
-    });
+typedef $$SetListsTableCreateCompanionBuilder = SetListsCompanion Function({
+  Value<int> id,
+  required String name,
+  Value<String?> description,
+  Value<DateTime> createdAt,
+  Value<DateTime> modifiedAt,
+});
+typedef $$SetListsTableUpdateCompanionBuilder = SetListsCompanion Function({
+  Value<int> id,
+  Value<String> name,
+  Value<String?> description,
+  Value<DateTime> createdAt,
+  Value<DateTime> modifiedAt,
+});
 
 final class $$SetListsTableReferences
     extends BaseReferences<_$AppDatabase, $SetListsTable, SetList> {
@@ -6425,30 +6411,26 @@ class $$SetListItemsTableTableManager
                     >
                   >(state) {
                     if (setListId) {
-                      state =
-                          state.withJoin(
-                                currentTable: table,
-                                currentColumn: table.setListId,
-                                referencedTable: $$SetListItemsTableReferences
-                                    ._setListIdTable(db),
-                                referencedColumn: $$SetListItemsTableReferences
-                                    ._setListIdTable(db)
-                                    .id,
-                              )
-                              as T;
+                      state = state.withJoin(
+                        currentTable: table,
+                        currentColumn: table.setListId,
+                        referencedTable: $$SetListItemsTableReferences
+                            ._setListIdTable(db),
+                        referencedColumn: $$SetListItemsTableReferences
+                            ._setListIdTable(db)
+                            .id,
+                      ) as T;
                     }
                     if (documentId) {
-                      state =
-                          state.withJoin(
-                                currentTable: table,
-                                currentColumn: table.documentId,
-                                referencedTable: $$SetListItemsTableReferences
-                                    ._documentIdTable(db),
-                                referencedColumn: $$SetListItemsTableReferences
-                                    ._documentIdTable(db)
-                                    .id,
-                              )
-                              as T;
+                      state = state.withJoin(
+                        currentTable: table,
+                        currentColumn: table.documentId,
+                        referencedTable: $$SetListItemsTableReferences
+                            ._documentIdTable(db),
+                        referencedColumn: $$SetListItemsTableReferences
+                            ._documentIdTable(db)
+                            .id,
+                      ) as T;
                     }
 
                     return state;
@@ -6476,18 +6458,16 @@ typedef $$SetListItemsTableProcessedTableManager =
       SetListItem,
       PrefetchHooks Function({bool setListId, bool documentId})
     >;
-typedef $$LabelsTableCreateCompanionBuilder =
-    LabelsCompanion Function({
-      required String name,
-      Value<int?> color,
-      Value<int> rowid,
-    });
-typedef $$LabelsTableUpdateCompanionBuilder =
-    LabelsCompanion Function({
-      Value<String> name,
-      Value<int?> color,
-      Value<int> rowid,
-    });
+typedef $$LabelsTableCreateCompanionBuilder = LabelsCompanion Function({
+  required String name,
+  Value<int?> color,
+  Value<int> rowid,
+});
+typedef $$LabelsTableUpdateCompanionBuilder = LabelsCompanion Function({
+  Value<String> name,
+  Value<int?> color,
+  Value<int> rowid,
+});
 
 final class $$LabelsTableReferences
     extends BaseReferences<_$AppDatabase, $LabelsTable, Label> {
@@ -6644,22 +6624,16 @@ class $$LabelsTableTableManager
               $$LabelsTableOrderingComposer($db: db, $table: table),
           createComputedFieldComposer: () =>
               $$LabelsTableAnnotationComposer($db: db, $table: table),
-          updateCompanionCallback:
-              ({
-                Value<String> name = const Value.absent(),
-                Value<int?> color = const Value.absent(),
-                Value<int> rowid = const Value.absent(),
-              }) => LabelsCompanion(name: name, color: color, rowid: rowid),
-          createCompanionCallback:
-              ({
-                required String name,
-                Value<int?> color = const Value.absent(),
-                Value<int> rowid = const Value.absent(),
-              }) => LabelsCompanion.insert(
-                name: name,
-                color: color,
-                rowid: rowid,
-              ),
+          updateCompanionCallback: ({
+            Value<String> name = const Value.absent(),
+            Value<int?> color = const Value.absent(),
+            Value<int> rowid = const Value.absent(),
+          }) => LabelsCompanion(name: name, color: color, rowid: rowid),
+          createCompanionCallback: ({
+            required String name,
+            Value<int?> color = const Value.absent(),
+            Value<int> rowid = const Value.absent(),
+          }) => LabelsCompanion.insert(name: name, color: color, rowid: rowid),
           withReferenceMapper: (p0) => p0
               .map(
                 (e) => (
@@ -7019,32 +6993,26 @@ class $$DocumentLabelsTableTableManager
                     >
                   >(state) {
                     if (documentId) {
-                      state =
-                          state.withJoin(
-                                currentTable: table,
-                                currentColumn: table.documentId,
-                                referencedTable: $$DocumentLabelsTableReferences
-                                    ._documentIdTable(db),
-                                referencedColumn:
-                                    $$DocumentLabelsTableReferences
-                                        ._documentIdTable(db)
-                                        .id,
-                              )
-                              as T;
+                      state = state.withJoin(
+                        currentTable: table,
+                        currentColumn: table.documentId,
+                        referencedTable: $$DocumentLabelsTableReferences
+                            ._documentIdTable(db),
+                        referencedColumn: $$DocumentLabelsTableReferences
+                            ._documentIdTable(db)
+                            .id,
+                      ) as T;
                     }
                     if (labelName) {
-                      state =
-                          state.withJoin(
-                                currentTable: table,
-                                currentColumn: table.labelName,
-                                referencedTable: $$DocumentLabelsTableReferences
-                                    ._labelNameTable(db),
-                                referencedColumn:
-                                    $$DocumentLabelsTableReferences
-                                        ._labelNameTable(db)
-                                        .name,
-                              )
-                              as T;
+                      state = state.withJoin(
+                        currentTable: table,
+                        currentColumn: table.labelName,
+                        referencedTable: $$DocumentLabelsTableReferences
+                            ._labelNameTable(db),
+                        referencedColumn: $$DocumentLabelsTableReferences
+                            ._labelNameTable(db)
+                            .name,
+                      ) as T;
                     }
 
                     return state;

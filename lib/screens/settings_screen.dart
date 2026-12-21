@@ -172,9 +172,9 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                     child: Chip(
                       label: Text(context.l10n.customDirectory),
                       avatar: const Icon(Icons.check, size: 18),
-                      backgroundColor: Theme.of(
-                        context,
-                      ).colorScheme.primaryContainer,
+                      backgroundColor: Theme.of(context)
+                          .colorScheme
+                          .primaryContainer,
                     ),
                   ),
                 if (kIsWeb)

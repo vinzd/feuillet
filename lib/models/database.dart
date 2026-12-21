@@ -474,9 +474,8 @@ class AppDatabase extends _$AppDatabase {
   /// Sets [id] as the default root directory; clears isDefault on all others.
   Future<void> setDefaultRootDirectory(int id) async {
     await transaction(() async {
-      await (update(
-        rootDirectories,
-      )).write(const RootDirectoriesCompanion(isDefault: Value(false)));
+      await (update(rootDirectories))
+          .write(const RootDirectoriesCompanion(isDefault: Value(false)));
       await (update(rootDirectories)..where((r) => r.id.equals(id))).write(
         const RootDirectoriesCompanion(isDefault: Value(true)),
       );
