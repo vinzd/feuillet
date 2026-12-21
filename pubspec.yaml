@@ -19,7 +19,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 version: 0.5.0
 
 environment:
-  sdk: ^3.12.0
+  sdk: ^3.13.0
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -35,7 +35,7 @@ dependencies:
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
-  cupertino_icons: ^1.0.9
+  cupertino_icons: ^2.0.0
 
   # Database
   drift: ^2.34.0
@@ -46,14 +46,14 @@ dependencies:
 
   # File system
   path_provider: ^2.1.6
-  file_picker: ^12.2.0
+  file_picker: ^13.3.3
   path: ^1.9.0
 
   # File watching for Syncthing support
   watcher: ^1.1.0
 
   # Drag and drop support for desktop
-  desktop_drop: ^0.7.1
+  desktop_drop: ^0.8.4
   cross_file: ^0.3.5+2
 
   # State management
@@ -77,14 +77,14 @@ dependencies:
   share_plus: ^13.1.0
 
   # Wake lock
-  wakelock_plus: ^1.6.1
+  wakelock_plus: ^1.8.2
 
   # Permissions
   permission_handler: ^13.0.2
-  macos_secure_bookmarks: ^0.2.1
+  macos_secure_bookmarks: ^0.3.0
 
   # Web platform interop (used by export_pdf_dialog_web.dart)
-  web: ^1.1.0
+  web: ^1.1.2
 
 dev_dependencies:
   flutter_test:
@@ -110,6 +110,9 @@ dev_dependencies:
 dependency_overrides:
   # image 4.11 uses decodeLazy, which is not present in archive 4.0.9.
   archive: ^4.6.0
+  # desktop_drop's portal support uses APIs compatible with dbus 0.8; align it
+  # with wakelock_plus, which requires dbus 0.8.
+  dbus: ^0.8.0
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
