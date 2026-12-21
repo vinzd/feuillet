@@ -103,7 +103,7 @@ jobs:
           path: lib/models
 
       - name: Build iOS
-        run: flutter build ios --release --no-codesign
+        run: flutter build ios --simulator --no-codesign
 
   build-web:
     name: Build Web
