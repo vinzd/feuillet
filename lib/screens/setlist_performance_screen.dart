@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+
 import '../utils/viewer_constants.dart';
+
 import 'package:pdfx/pdfx.dart';
 
 import '../l10n/l10n_extension.dart';

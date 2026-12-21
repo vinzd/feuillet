@@ -1,5 +1,6 @@
 import 'package:drift/drift.dart' as drift;
 import 'package:flutter/foundation.dart' show kIsWeb;
+
 import '../models/database.dart';
 import 'database_service.dart';
 import 'file_watcher_service.dart';

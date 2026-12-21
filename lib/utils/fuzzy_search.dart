@@ -1,4 +1,5 @@
 import 'package:fuzzy/fuzzy.dart';
+
 import '../models/database.dart';
 
 /// Performs fuzzy search on a list of documents by name.

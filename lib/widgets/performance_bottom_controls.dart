@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../l10n/l10n_extension.dart';
 import '../models/view_mode.dart';
 import '../utils/viewer_constants.dart';

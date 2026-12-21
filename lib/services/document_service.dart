@@ -1,5 +1,6 @@
 import 'dart:io';
 import 'dart:async';
+
 import 'package:drift/drift.dart' as drift;
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/foundation.dart';
@@ -10,6 +11,7 @@ import 'package:watcher/watcher.dart';
 // cross_file is used for the XFile type from desktop_drop
 // ignore: depend_on_referenced_packages
 import 'package:cross_file/cross_file.dart' show XFile;
+
 import '../models/database.dart';
 import 'database_service.dart';
 import 'file_access_service.dart';

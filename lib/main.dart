@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:feuillet/l10n/app_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:permission_handler/permission_handler.dart';
+
 import 'router/app_router.dart';
 import 'services/database_service.dart';
 import 'services/file_watcher_service.dart';

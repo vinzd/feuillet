@@ -2,6 +2,7 @@ import 'package:drift/drift.dart' hide Column;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
+
 import '../l10n/l10n_extension.dart';
 import '../models/database.dart';
 import '../router/app_router.dart';
