@@ -28,6 +28,7 @@ import '../utils/page_spread_calculator.dart';
 import '../utils/zoom_pan_gesture_handler.dart';
 import '../widgets/cached_pdf_page.dart';
 import '../widgets/cached_pdf_view.dart';
+import '../widgets/clearable_text_field.dart';
 import '../widgets/display_settings_panel.dart';
 import '../widgets/drawing_canvas.dart';
 import '../widgets/export_pdf_dialog.dart';
@@ -926,7 +927,7 @@ class _DocumentViewerScreenState extends ConsumerState<DocumentViewerScreen>
                       ),
                       const Divider(),
                     ],
-                    TextField(
+                    ClearableTextField(
                       controller: controller,
                       decoration: InputDecoration(
                         labelText: context.l10n.createNewLabel,

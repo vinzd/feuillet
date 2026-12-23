@@ -711,4 +711,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get createNewLabel => 'Créer une nouvelle étiquette';
+
+  @override
+  String get clearInput => 'Effacer le champ';
 }

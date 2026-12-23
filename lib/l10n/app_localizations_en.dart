@@ -706,4 +706,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get createNewLabel => 'Create new label';
+
+  @override
+  String get clearInput => 'Clear input';
 }

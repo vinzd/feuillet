@@ -324,5 +324,6 @@
   "addLabels": "Add Labels",
   "newLabelName": "New label name",
   "apply": "Apply",
-  "createNewLabel": "Create new label"
+  "createNewLabel": "Create new label",
+  "clearInput": "Clear input"
 }

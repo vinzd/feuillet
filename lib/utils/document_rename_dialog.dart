@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../l10n/l10n_extension.dart';
+import '../widgets/clearable_text_field.dart';
 
 /// Shows the rename dialog and returns the trimmed new name, or null if
 /// cancelled or unchanged.
@@ -14,7 +15,7 @@ Future<String?> showRenameDocumentDialog(
       context: context,
       builder: (context) => AlertDialog(
         title: Text(context.l10n.renameDocumentTitle),
-        content: TextField(
+        content: ClearableTextField(
           controller: controller,
           autofocus: true,
           decoration: InputDecoration(labelText: context.l10n.name),
