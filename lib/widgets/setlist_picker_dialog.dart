@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../l10n/l10n_extension.dart';
 import '../models/database.dart';
 import '../services/setlist_service.dart';
+import 'clearable_text_field.dart';
 
 /// Dialog for selecting a set list to add documents to
 class SetListPickerDialog extends StatefulWidget {
@@ -116,7 +117,7 @@ class _SetListPickerDialogState extends State<SetListPickerDialog> {
                         ),
                         child: Column(
                           children: [
-                            TextField(
+                            ClearableTextField(
                               controller: _nameController,
                               decoration: InputDecoration(
                                 labelText: context.l10n.name,
@@ -126,7 +127,7 @@ class _SetListPickerDialogState extends State<SetListPickerDialog> {
                               onChanged: (_) => setState(() {}),
                             ),
                             const SizedBox(height: 8),
-                            TextField(
+                            ClearableTextField(
                               controller: _descriptionController,
                               decoration: InputDecoration(
                                 labelText: context.l10n.descriptionOptional,

@@ -26,6 +26,7 @@ import '../providers/label_providers.dart';
 import '../utils/document_rename_dialog.dart';
 import '../utils/fuzzy_search.dart';
 import '../utils/snackbar_extension.dart';
+import '../widgets/clearable_text_field.dart';
 import '../widgets/document_card.dart';
 import '../widgets/file_tree_view.dart';
 import '../widgets/setlist_picker_dialog.dart';
@@ -1273,7 +1274,7 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
                 // Search bar
                 Padding(
                   padding: const EdgeInsets.all(16.0),
-                  child: TextField(
+                  child: ClearableTextField(
                     decoration: InputDecoration(
                       hintText: context.l10n.searchPdfsHint,
                       prefixIcon: const Icon(Icons.search),
@@ -1778,7 +1779,7 @@ class _LabelPickerDialogState extends State<_LabelPickerDialog> {
                 ),
               ),
             const SizedBox(height: 8),
-            TextField(
+            ClearableTextField(
               controller: _newLabelController,
               decoration: InputDecoration(
                 labelText: context.l10n.newLabelName,

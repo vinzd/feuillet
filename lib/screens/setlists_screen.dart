@@ -8,6 +8,7 @@ import '../providers/setlist_providers.dart';
 import '../router/app_router.dart';
 import '../services/setlist_service.dart';
 import '../utils/snackbar_extension.dart';
+import '../widgets/clearable_text_field.dart';
 import '../widgets/layer_dialogs.dart';
 
 /// Screen showing all set lists
@@ -35,7 +36,7 @@ class _SetListsScreenState extends ConsumerState<SetListsScreen> {
         content: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            TextField(
+            ClearableTextField(
               controller: nameController,
               decoration: InputDecoration(
                 labelText: context.l10n.name,
@@ -44,7 +45,7 @@ class _SetListsScreenState extends ConsumerState<SetListsScreen> {
               autofocus: true,
             ),
             const SizedBox(height: 16),
-            TextField(
+            ClearableTextField(
               controller: descController,
               decoration: InputDecoration(
                 labelText: context.l10n.descriptionOptional,

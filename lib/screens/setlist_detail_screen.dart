@@ -10,6 +10,7 @@ import '../services/database_service.dart';
 import '../services/setlist_service.dart';
 import '../utils/fuzzy_search.dart';
 import '../utils/snackbar_extension.dart';
+import '../widgets/clearable_text_field.dart';
 
 /// Screen for viewing and editing a set list
 class SetListDetailScreen extends StatefulWidget {
@@ -206,7 +207,7 @@ class _SetListDetailScreenState extends State<SetListDetailScreen> {
                     }
                   }
                 },
-                child: TextField(
+                child: ClearableTextField(
                   controller: _titleController,
                   focusNode: _titleFocusNode,
                   style:
@@ -283,7 +284,7 @@ class _SetListDetailScreenState extends State<SetListDetailScreen> {
                           leading: CircleAvatar(child: Text('${index + 1}')),
                           title: Text(doc.name),
                           subtitle: _editingItemId == item.id
-                              ? TextField(
+                              ? ClearableTextField(
                                   controller: _labelController,
                                   autofocus: true,
                                   style: const TextStyle(
@@ -376,7 +377,7 @@ class _DocumentPickerDialogState extends State<_DocumentPickerDialog> {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            TextField(
+            ClearableTextField(
               decoration: InputDecoration(
                 hintText: context.l10n.searchDocumentsHint,
                 prefixIcon: const Icon(Icons.search),

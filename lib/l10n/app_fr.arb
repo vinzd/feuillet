@@ -216,5 +216,6 @@
   "addLabels": "Ajouter des étiquettes",
   "newLabelName": "Nom de la nouvelle étiquette",
   "apply": "Appliquer",
-  "createNewLabel": "Créer une nouvelle étiquette"
+  "createNewLabel": "Créer une nouvelle étiquette",
+  "clearInput": "Effacer le champ"
 }

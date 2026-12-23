@@ -1261,6 +1261,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Create new label'**
   String get createNewLabel;
+
+  /// No description provided for @clearInput.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear input'**
+  String get clearInput;
 }
 
 class _AppLocalizationsDelegate

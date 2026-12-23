@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../l10n/l10n_extension.dart';
 import '../models/database.dart';
+import 'clearable_text_field.dart';
 
 /// Helper class for layer-related dialogs
 class LayerDialogs {
@@ -19,7 +20,7 @@ class LayerDialogs {
       context: context,
       builder: (context) => AlertDialog(
         title: Text(title),
-        content: TextField(
+        content: ClearableTextField(
           controller: controller,
           decoration: InputDecoration(
             labelText: labelText,
